@@ -1,4 +1,8 @@
 ```
+sudo apt install python3-genshi
+```
+
+```
 trac-admin my-trac initenv
 
 git submodule add https://github.com/hilbix/traccsvplugin.git
