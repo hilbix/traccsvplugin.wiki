@@ -8,7 +8,7 @@ trac-admin my-trac initenv
 git submodule add https://github.com/hilbix/traccsvplugin.git
 ( cd traccsvplugin && python3 setup.py bdist_egg )
 
-ln -s traccsvplugin/dist/*.egg my-trac/plugins/
+ln -s --relative traccsvplugin/dist/*.egg my-trac/plugins/
 ```
 
 in `my-trac/conf/trac.ini` add:
